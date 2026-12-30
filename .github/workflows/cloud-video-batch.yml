@@ -43,7 +43,7 @@ jobs:
 
       - name: Install open-source media stack
         run: |
-          pip install -q edge-tts imageio-ffmpeg Pillow requests
+          pip install -q edge-tts gTTS imageio-ffmpeg Pillow requests
           npm ci --no-audit --no-fund
 
       - name: Build args
