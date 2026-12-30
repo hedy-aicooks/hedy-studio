@@ -1,0 +1,5 @@
+node_modules/
+.remotion/
+*.log
+out/*.png
+.DS_Store
