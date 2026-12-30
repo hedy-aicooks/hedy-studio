@@ -1,0 +1,138 @@
+{
+  "languages": {
+    "en": {"voice": "en-US-AndrewNeural", "rate": "+8%", "label": "English"},
+    "ru": {"voice": "ru-RU-DmitryNeural", "rate": "+5%", "label": "Русский"},
+    "vi": {"voice": "vi-VN-NamMinhNeural", "rate": "+5%", "label": "Tiếng Việt"},
+    "zh": {"voice": "zh-CN-YunxiNeural", "rate": "+5%", "label": "简体中文"}
+  },
+  "products": [
+    {
+      "id": "hd700",
+      "brand": "HEDY",
+      "domain": "hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700.html",
+      "image": "drive-family.png",
+      "accent": "#38BDF8",
+      "eyebrow": "01 / VECTOR DRIVE PLATFORM",
+      "headline": "HD700 · HD710 · HD300",
+      "subline": "Application-engineered AC drives for machine builders, OEM since 2011.",
+      "specs": [
+        {"label": "Power range", "value": "0.4–400 kW"},
+        {"label": "Starting torque", "value": "0.5 Hz / 100%"},
+        {"label": "Certification", "value": "UL / CE"},
+        {"label": "Quality", "value": "ISO 9001"}
+      ],
+      "metrics": [
+        {"label": "Dual CPU control", "value": "Built-in PID"},
+        {"label": "16 industries", "value": "42 cases"},
+        {"label": "OEM customization", "value": "Parameter presets"}
+      ],
+      "industries": ["Cold storage", "Solar pumping", "Rice milling", "Water supply", "Textile", "Dyeing", "Coatings", "Mixing", "Extrusion", "Conveying", "Aquaculture", "Hotels & resorts", "Restaurants & chains", "Education", "Healthcare", "Retail"],
+      "cta": "Tell us your machine. Get an engineering proposal.",
+      "sites": "hedydrives.com · aicooks-dckv.com · hedycomputer.com",
+      "scripts": {
+        "en": "HEDY builds drives around your machine. HD700 vector control covers zero point four to four hundred kilowatts, with zero point five hertz, one hundred percent starting torque. Dual CPU control, built in PID, and full OEM customization. AICOOKS demand-controlled kitchen ventilation cuts fan electricity by fifty to eighty percent. OEM engineering and global support. HEDY.",
+        "ru": "HEDY создаёт приводы под вашу машину. Векторное управление HD700 покрывает диапазон от ноль целых четырех до четырехсот киловатт и даёт сто процентов пускового момента на частоте ноль целых пять герц. Двойной процессор, встроенный ПИД-регулятор и полная OEM-кастомизация. Вентиляция AICOOKS DCKV снижает расход электроэнергии вентиляторов на пятьдесят-восемьдесят процентов. Инженерные решения и поддержка по всему миру. HEDY.",
+        "vi": "HEDY thiết kế biến tần phù hợp với từng dây chuyền máy móc. HD700 điều khiển vector từ zero điểm bốn đến bốn trăm kilowatt, mô-men khởi động một trăm phần trăm ở zero điểm năm hertz. Bộ xử lý kép, PID tích hợp và tùy biến OEM đầy đủ. Hệ thống thông gió AICOOKS DCKV giảm điện năng quạt từ năm mươi đến tám mươi phần trăm. Giải pháp kỹ thuật và hỗ trợ toàn cầu. HEDY.",
+        "zh": "海为驱动器，为您的设备量身打造。HD700 矢量控制覆盖 0.4 至 400 千瓦，0.5 赫兹即可输出百分之百启动转矩。双 CPU 控制、内置 PID，支持完整 OEM 定制。AICOOKS 需求控制厨房通风可降低风机用电百分之五十至八十。工程设计与全球支持，尽在 HEDY。"
+      },
+      "hashtags": ["#VFD", "#VectorDrive", "#OEM", "#IndustrialAutomation", "#HEDY"]
+    },
+    {
+      "id": "solar-pump",
+      "brand": "HEDY",
+      "domain": "hedydrives.com",
+      "url": "https://www.hedydrives.com/solutions-solar-pump.html",
+      "image": "drive-family.png",
+      "accent": "#22D3EE",
+      "eyebrow": "02 / SOLAR WATER PUMPING",
+      "headline": "HD300 · Solar Pump Controller",
+      "subline": "MPPT solar pumping with dry-run protection for off-grid water supply.",
+      "specs": [
+        {"label": "Control", "value": "MPPT tracking"},
+        {"label": "Protection", "value": "Dry-run / surge"},
+        {"label": "Family", "value": "HD300"},
+        {"label": "OEM", "value": "Parameter presets"}
+      ],
+      "metrics": [
+        {"label": "Power source", "value": "Solar / hybrid"},
+        {"label": "Application", "value": "Off-grid water"},
+        {"label": "Support", "value": "Global OEM"}
+      ],
+      "industries": ["Solar pumping", "Water supply", "Aquaculture", "Cold storage", "Agriculture", "Irrigation", "Rice milling", "Municipal water", "Remote sites", "Livestock", "Greenhouses", "Hotels & resorts", "Education", "Healthcare", "Retail", "Mining"],
+      "cta": "Tell us your pump and solar array. Get a matched controller proposal.",
+      "sites": "hedydrives.com · aicooks-dckv.com · hedycomputer.com",
+      "scripts": {
+        "en": "Off-grid water needs a controller built for sunlight that changes by the minute. HEDY HD300 tracks the maximum power point with MPPT and protects pumps against dry running and surges. Engineered for solar water supply, aquaculture and irrigation, with OEM parameter presets for your system. HEDY drives, built around your machine.",
+        "ru": "Автономное водоснабжение требует контроллера, готового к меняющемуся солнцу. HEDY HD300 отслеживает точку максимальной мощности MPPT и защищает насос от сухого хода и скачков напряжения. Решение для солнечного водоснабжения, аквакультуры и орошения с OEM-настройками параметров под вашу систему. HEDY.",
+        "vi": "Cấp nước độc lập cần bộ điều khiển thích ứng với nắng thay đổi từng phút. HEDY HD300 theo dõi điểm công suất tối đa MPPT và bảo vệ bơm chạy khô, quá áp. Ứng dụng cho bơm nước mặt trời, nuôi trồng thủy sản và tưới tiêu, với cài đặt tham số OEM theo hệ thống của bạn. HEDY.",
+        "zh": "离网供水需要能适应光照瞬息变化的控制器。海为 HD300 采用 MPPT 最大功率点跟踪，具备缺水保护与浪涌防护，专为太阳能供水、水产养殖与灌溉设计，并可按您的系统提供 OEM 参数预设。海为，为您的设备量身打造。"
+      },
+      "hashtags": ["#SolarPump", "#MPPT", "#OffGrid", "#WaterPumping", "#HEDY"]
+    },
+    {
+      "id": "dckv",
+      "brand": "AICOOKS",
+      "domain": "aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/products.html",
+      "image": "dckv-cabinet.jpg",
+      "accent": "#34D399",
+      "eyebrow": "03 / DEMAND-CONTROLLED VENTILATION",
+      "headline": "AICOOKS DCKV",
+      "subline": "Sensors, smart control and VFDs cut fan power without losing capture.",
+      "specs": [
+        {"label": "Fan electricity", "value": "50–80% less"},
+        {"label": "CVC lab saving", "value": "54.13%"},
+        {"label": "Payback", "value": "12–24 mo"},
+        {"label": "Integration", "value": "BMS / BACnet"}
+      ],
+      "metrics": [
+        {"label": "Exhaust fan electricity", "value": "50–80%"},
+        {"label": "Lab-tested saving", "value": "54.13%"},
+        {"label": "Typical payback", "value": "12–24 mo"}
+      ],
+      "industries": ["Hotels & resorts", "Restaurants & chains", "Commercial kitchens", "Airports", "Education", "Healthcare", "Retail", "Food courts", "Catering", "Stadiums", "Cruise ships", "Shopping malls", "Hospitals", "Corporate canteens", "Industrial canteens", "Resorts"],
+      "cta": "Ask for a measured savings proposal for your kitchen.",
+      "sites": "aicooks-dckv.com · aicooks-dckv.net · heddrives.com",
+      "scripts": {
+        "en": "Commercial kitchens exhaust around the clock, regardless of demand. AICOOKS DCKV reads heat, humidity and cooking load in real time, then adjusts fans, dampers and supply air automatically. Measured exhaust fan electricity savings reach fifty to eighty percent, with lab-tested fifty-four point one three percent and typical payback in twelve to twenty-four months. Capture stays intact. Ask for a measured proposal.",
+        "ru": "Кухни отелей и ресторанов работают круглосуточно, но нагрузка меняется постоянно. AICOOKS DCKV в реальном времени измеряет тепло, влажность и загрузку, автоматически регулируя вентиляторы, клапаны и приток. Замеренная экономия электроэнергии вытяжных вентиляторов составляет пятьдесят-восемьдесят процентов, срок окупаемости обычно двенадцать-двадцать четыре месяца. Запросите расчёт для вашего объекта.",
+        "vi": "Bếp thương mại chạy quạt suốt ngày dù tải nấu thay đổi. AICOOKS DCKV đo nhiệt, độ ẩm và tải nấu theo thời gian thực, tự động điều chỉnh quạt, cửa gió và cấp khí. Điện năng quạt hút giảm đo được từ năm mươi đến tám mươi phần trăm, thời gian thu hồi vốn mười hai đến hai mươi bốn tháng. Hãy yêu cầu báo cáo tiết kiệm đo lường cho bếp của bạn.",
+        "zh": "商用厨房排风昼夜不停，但负荷时刻变化。AICOOKS DCKV 实时感知热量、湿度与烹饪负荷，自动调节风机、风阀与补风。实测排风机节电可达百分之五十至八十，实验室验证节电率 54.13%，投资回收期通常 12 至 24 个月，同时保持排烟效果。欢迎获取实测节能方案。"
+      },
+      "hashtags": ["#DCKV", "#KitchenVentilation", "#EnergySaving", "#HVAC", "#AICOOKS"]
+    },
+    {
+      "id": "mini-pc",
+      "brand": "HEDY Computing",
+      "domain": "hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/mini-pc.html",
+      "image": "mini-pc-ai-host.jpg",
+      "accent": "#A78BFA",
+      "eyebrow": "04 / OEM COMPUTING & EDGE AI",
+      "headline": "Mini PC · AI Host · Panel PC",
+      "subline": "OEM / ODM & EMS manufacturing from Guangzhou, built to your specification.",
+      "specs": [
+        {"label": "Form factors", "value": "Mini / AIO / Panel"},
+        {"label": "Panel PC", "value": "Fanless · IP65"},
+        {"label": "All-in-One", "value": "21.5–27 inch"},
+        {"label": "Service", "value": "OEM / ODM / EMS"}
+      ],
+      "metrics": [
+        {"label": "Edge AI", "value": "Mini PC host"},
+        {"label": "Industrial", "value": "Wide temp"},
+        {"label": "Engineering", "value": "Built to spec"}
+      ],
+      "industries": ["Retail POS", "Digital signage", "Industrial automation", "Smart factories", "Kiosks", "Queue management", "Healthcare", "Education", "Hospitality", "Logistics", "Edge AI", "Security", "Transportation", "Food service", "Banking", "Government"],
+      "cta": "Send your specification. Get an OEM / ODM quotation.",
+      "sites": "hedycomputer.com · heddrives.com · aicooks-dckv.com",
+      "scripts": {
+        "en": "HEDY Computing builds mini PCs, AI edge hosts, all-in-one desktops and fanless industrial panel PCs to your exact specification. Fanless IP65 front panels, wide-temperature operation, and full OEM ODM and EMS manufacturing from Guangzhou. From retail point of sale to edge AI deployments, tell us your specification and get an engineering quotation.",
+        "ru": "HEDY Computing производит мини-ПК, хосты для Edge AI, моноблоки и безвентиляторные промышленные панельные ПК по вашим требованиям. Защищённая передняя панель IP65, широкий температурный диапазон, полный цикл OEM, ODM и EMS в Гуанчжоу. От кассовых терминалов до Edge AI — пришлите спецификацию и получите инженерное предложение.",
+        "vi": "HEDY Computing sản xuất mini PC, máy chủ AI biên, máy tính all-in-one và bảng điều khiển công nghiệp không quạt theo đúng thông số của bạn. Mặt trước IP65, hoạt động nhiệt độ rộng, sản xuất OEM, ODM và EMS tại Quảng Châu. Từ POS bán lẻ đến AI biên, hãy gửi thông số kỹ thuật để nhận báo giá kỹ thuật.",
+        "zh": "海为计算机按您的规格定制迷你主机、边缘 AI 主机、一体机与无风扇工业平板电脑。前面板 IP65、宽温运行，提供广州 OEM / ODM / EMS 全流程制造。从零售 POS 到边缘 AI 部署，欢迎发送规格书获取工程报价。"
+      },
+      "hashtags": ["#MiniPC", "#EdgeAI", "#IndustrialPC", "#OEM", "#HEDYComputing"]
+    }
+  ]
+}
