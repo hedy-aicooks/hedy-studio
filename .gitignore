@@ -2,4 +2,6 @@ node_modules/
 .remotion/
 *.log
 out/*.png
+public/*/*/
+public/voice_manifest.json
 .DS_Store
