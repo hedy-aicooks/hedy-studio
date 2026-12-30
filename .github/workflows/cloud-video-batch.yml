@@ -1,0 +1,75 @@
+name: Cloud Remotion video batch (zero local CPU, zero model credits)
+
+on:
+  schedule:
+    - cron: '40 3 * * *'
+  workflow_dispatch:
+    inputs:
+      products:
+        description: 'Comma-separated product ids (blank = all)'
+        type: string
+        default: ''
+      langs:
+        description: 'Comma-separated languages: en,ru,vi,zh (blank = all)'
+        type: string
+        default: ''
+      aspect:
+        description: 'Output aspect'
+        type: choice
+        options: ['both', 'vertical', 'horizontal']
+        default: 'both'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hedy-video-batch
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install open-source media stack
+        run: |
+          pip install -q edge-tts imageio-ffmpeg Pillow requests
+          npm ci --no-audit --no-fund
+
+      - name: Build args
+        id: args
+        shell: bash
+        run: |
+          P="${{ inputs.products }}"
+          L="${{ inputs.langs }}"
+          PARGS=""
+          if [ -n "$P" ]; then PARGS="--products ${P//,/ }"; fi
+          if [ -n "$L" ]; then LARGS="--langs ${L//,/ }"; fi
+          echo "pargs=$PARGS $LARGS" >> "$GITHUB_OUTPUT"
+
+      - name: Render product videos and captions
+        run: python batch.py --aspect "${{ inputs.aspect || 'both' }}" --concurrency 2 ${{ steps.args.outputs.pargs }}
+
+      - name: Upload rendered videos, subtitles and platform copy
+        uses: actions/upload-artifact@v4
+        with:
+          name: hedy-videos-${{ github.run_number }}
+          path: |
+            out/*.mp4
+            out/*_copy.json
+            out/render_manifest.json
+            public/*/*/captions.srt
+          retention-days: 30
+          if-no-files-found: warn
