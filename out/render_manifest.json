@@ -1,0 +1,34 @@
+[
+  {
+    "file": "hd700_en_9x16.mp4",
+    "product": "hd700",
+    "lang": "en",
+    "aspect": "9x16",
+    "url": "https://www.hedydrives.com/products-hd700.html",
+    "domain": "hedydrives.com",
+    "hashtags": [
+      "#VFD",
+      "#VectorDrive",
+      "#OEM",
+      "#IndustrialAutomation",
+      "#HEDY"
+    ],
+    "mb": 2.62
+  },
+  {
+    "file": "hd700_en_16x9.mp4",
+    "product": "hd700",
+    "lang": "en",
+    "aspect": "16x9",
+    "url": "https://www.hedydrives.com/products-hd700.html",
+    "domain": "hedydrives.com",
+    "hashtags": [
+      "#VFD",
+      "#VectorDrive",
+      "#OEM",
+      "#IndustrialAutomation",
+      "#HEDY"
+    ],
+    "mb": 2.58
+  }
+]
